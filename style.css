@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Malgun Gothic', 'Apple SD Gothic Neo', Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    min-width: 1080px;
+}
+
+.browser-ui-top {
+    height: 40px; 
+    background-color: #f5f5f5; 
+    border-bottom: 1px solid #ddd;
+}
+.browser-ui-bottom {
+    height: 50px; 
+    background-color: #f5f5f5; 
+    border-top: 1px solid #ddd;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+.header-content-pc, .main-banner-pc, .main-content-pc {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.nexon-header-pc {
+    border-bottom: 1px solid #eee;
+    background-color: white;
+}
+
+.header-content-pc {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.menu-text-pc {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    flex-grow: 1;
+}
+
+.nexon-logo-pc {
+    font-size: 24px;
+    font-weight: 900;
+    color: #333;
+    letter-spacing: 2px;
+}
+
+.auth-buttons-pc {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-grow: 1;
+    justify-content: flex-end;
+}
+
+.register-link-pc {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.login-button-pc {
+    padding: 8px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+.main-banner-pc {
+    position: relative;
+    height: 550px;
+    background-color: #343c4c;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.banner-inner-content-pc {
+    text-align: center;
+    color: white;
+    z-index: 10;
+}
+
+.banner-subtext-pc {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.banner-title-pc {
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+.banner-button-pc {
+    padding: 15px 40px;
+    background-color: transparent;
+    border: 1px solid white;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.slider-indicator-pc {
+    width: 100%;
+    height: 10px;
+    background-color: rgba(255, 255, 255, 0.2);
+    position: absolute;
+    bottom: 0;
+}
+
+
+.main-content-pc {
+    padding: 40px 0 60px 0;
+}
+
+.section-header-pc {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+
+.section-title-pc {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.customer-links-pc {
+    font-size: 13px;
+    color: #666;
+    display: flex;
+    gap: 15px;
+}
+
+.content-wrapper-pc {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.game-carousel-pc {
+    flex-grow: 1;
+}
+
+.carousel-controls-top-pc {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.hashtag-pc {
+    font-size: 14px;
+    color: #0099ff;
+    padding: 5px 10px;
+    background-color: #e0f0ff;
+    border-radius: 5px;
+}
+
+.navigation-arrows-pc button {
+    background: none;
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.game-list-pc {
+    display: flex;
+    gap: 15px;
+}
+
+.game-card-pc {
+    width: 220px;
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.image-box-pc {
+    height: 300px;
+    position: relative;
+    overflow: hidden;
+}
+.purple-bg { background-color: #6a329d; }
+.green-bg { background-color: #2e964b; }
+.blue-bg { background-color: #4a90e2; }
+
+.label-pc {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    padding: 3px 8px;
+    font-size: 11px;
+    font-weight: bold;
+    color: white;
+    border-radius: 3px;
+}
+.pick-label { background-color: #ff6600; }
+.recommend-label { background-color: #00aaff; }
+
+.info-box-pc {
+    padding: 10px;
+}
+
+.game-title-pc {
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+    margin-top: 5px;
+}
+
+.game-subtitle-pc {
+    font-size: 12px;
+    color: #888;
+    margin-top: 5px;
+}
+
+.world-button-pc {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    color: #666;
+    padding: 5px 10px;
+    font-size: 11px;
+    border-radius: 4px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+
+.login-container-pc {
+    min-width: 300px;
+    max-width: 300px;
+    padding-top: 55px;
+}
+
+.top-buttons-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.top-buttons-row .small-btn {
+    flex-grow: 1;
+    padding: 8px 5px;
+    font-size: 12px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    background-color: #f7f7f7;
+    color: #666;
+    font-weight: normal;
+}
+
+.login-btn-pc {
+    width: 100%;
+    padding: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.login-btn-pc.black-bg {
+    background-color: #333333;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.dual-buttons-pc {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 30px;
+}
+
+.dual-buttons-pc .login-btn-pc.dark-gray-bg {
+    width: 50%;
+    background-color: #4a4a4a;
+    color: white;
+    padding: 15px;
+}
+
+.social-login-pc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: none; 
+    padding-top: 0;
+    margin-bottom: 15px;
+}
+
+.separator-text-pc {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.social-icons-pc {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.icon-pc {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+}
+.google-icon { background-color: #dd4b39; }
+.facebook-icon { background-color: #3b5998; }
+.naver-icon { background-color: #1ec800; }
+.apple-icon { background-color: #333; }
+
+.auth-links-pc {
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.auth-links-pc a {
+    color: #666;
+    text-decoration: none;
+}
+.auth-links-pc .divider {
+    color: #ccc;
+    margin: 0 8px;
+}
+
+.promotion-bar-pc {
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    color: #333;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.promotion-bar-pc p {
+    margin: 0;
+    line-height: 1.4;
+    padding-right: 10px;
+}
+
+.promotion-bar-pc .close-x-pc {
+    font-size: 14px;
+    color: #999;
+}
